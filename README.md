@@ -1,3 +1,5 @@
+![AeroVision 3D AR](aerovision-3d-ar-banner.jpeg)
+
 # AeroVision 3D AR
 
 Visualizador experimental de modelos 3D com câmera de fundo opcional. Autor: Waly Robert. Derivado do projeto no Google AI Studio, com importação autocontida, liberação de recursos e descrição do escopo real.
